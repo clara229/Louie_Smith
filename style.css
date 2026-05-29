@@ -1,0 +1,301 @@
+* {
+    box-sizing: border-box;
+    margin: 0%;
+}
+
+body {
+    display: flex;
+}
+
+a {
+    text-decoration: none;
+}
+
+.BarraLateral {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    justify-content: space-between;
+    height: 100vh;
+    width: 22%;
+    position: sticky;
+    top: 0;
+    background-color: rgb(255, 255, 255);
+    padding: 45px;
+}
+
+.BarraLateral ul {
+    list-style: none;
+    padding: 0;
+}
+
+.PrincipalLink {
+    text-decoration: none;
+    color: #4e4e4e;
+    text-align: center;
+    list-style: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 600;
+    padding-top: 3em;
+    height: 10px;
+}
+
+#Titulo {
+    color: black;
+}
+
+.icone {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+#corteMeio {
+    display: flex;
+}
+
+#corteMeio>* {
+    width: 50%;
+}
+
+.carrossel {
+    display: flex;
+}
+
+#Imagem {
+    width: 100%;
+    height: 963px;
+    object-fit: cover;
+}
+
+
+.form {
+    margin-top: 20em;
+    text-align: center;
+    color: black;
+    font-size: 16px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 500;
+    position: relative;
+}
+
+.p {
+    padding: 5px;
+}
+
+.ww {
+    padding: 6px 40px 6px 12px;
+    width: 224px;
+    height: 52px;
+    font-size: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: rgb(117, 117, 117);
+    border: 1px solid rgb(202, 202, 155);
+    outline: 0;
+    background-color: white;
+    text-align: left;
+}
+
+#texto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    padding: 50px;
+}
+
+.titulo {
+    color: #ededed;
+    font-size: 70px;
+    font-weight: 900;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    position: absolute;
+    bottom: 68vh;
+}
+
+.hello {
+    font-size: 24px;
+    color: #bfbfbf;
+    position: relative;
+    z-index: 3;
+    left: 1.9em;
+    font-family: 'Montserrat', arial, sans-serif;
+    z-index: 2;
+}
+
+.CJ {
+    font-size: 40px;
+    color: #ccb78f;
+    font-weight: 900;
+    letter-spacing: 1px;
+    font-family: 'Poppins', Arial, sans-serif;
+    padding-left: 3vh;
+    z-index: 2;
+}
+
+.CJ span {
+    color: black;
+}
+
+#Descricao {
+    font-size: 18px;
+    font-family: 'Montserrat', arial, sans-serif;
+    color: #999999;
+    padding-left: 3vh;
+    padding-top: 2em;
+    z-index: 2;
+}
+
+#Assinatura {
+    font-family: "Herr Von Muellerhoff", Arial, sans-serif;
+    font-size: 40px;
+    font-weight: 500;
+    padding-top: 20px;
+    padding-left: 3vh;
+    z-index: 2;
+}
+
+.Redes {
+    padding-left: 3vh;
+
+    letter-spacing: 3em;
+}
+
+#homeRow {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.fotos {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.AviaoDePapel {
+    position: absolute;
+    bottom: 10%;
+    right: 5%
+}
+
+.fotos {
+    margin-left: 22%;
+    flex-direction: row;
+    justify-content: center;
+    display: flex;
+    padding-top: 3em;
+    width: 220px;
+    height: 210px;
+    object-fit: cover;
+    padding-right: 7em;
+}
+
+.instagram{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 22%;
+}
+
+.instagram span{
+    color: black;
+    font-size: 16px;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    text-align: center;
+    padding-top: 3em;
+}
+
+#rodape{
+    width: 100%;
+    background-color: #242423;
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 6em;
+    padding-top: 5em;
+    height: 560.13px;
+    padding: 100px 200px;
+}
+
+.RR{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.RR>div>h2 {color: white;}
+
+.RR>div>span {color: white;}
+
+#rodape1{
+    color: white;
+    width: 302.94px;
+    height: 329px;
+}
+
+#roda4>span {color: white;
+width: 100%;
+text-align: center;}
+
+#imagensrodape{
+    display: flex;
+    flex-wrap: wrap;
+    width: 300px;
+}
+.imagemdoR>img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+
+}
+
+#Rodape2{
+    width: 302.94px;
+    padding-left: 4em;
+    display: flex;
+    flex-direction: column;
+}
+
+#Rodape2 a{
+color: rgba(255, 255, 255, 0.5);
+font-size: 14px;
+font-family: 'montserrat', Arial, sans-serif;
+display: flex;
+justify-content: space-between;
+align-items: center;
+width: 100%;
+padding: 5px 0;
+border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+transition: color 0.3s;
+}
+
+#Rodape2 span{
+    color: white;
+}
+
+#roda3{
+    width: 302.94px;
+    height: 329px;
+    padding-left: 4em;
+    display: flex;
+    flex-direction: column;
+}
+#Roda3 span{
+    color: white;
+    font-size: 14px;
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+
+#roda4 {display: flex;
+justify-content: center;
+letter-spacing: 1%;
+}
+
